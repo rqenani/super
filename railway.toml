@@ -1,0 +1,6 @@
+# Optional Railway config
+# This file is not strictly required when using a Dockerfile,
+# but it documents the default PORT and service name.
+[service]
+name = "pa-merak-portal"
+# Railway automatically sets $PORT; no need to hardcode.

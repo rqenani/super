@@ -1,0 +1,71 @@
+Title: Teknologjia shqiptare ngjit nivelin
+Summary: Start-up-et vendase marrin fonde dhe sjellin risi.
+Content: Ekosistemi i inovacionit në Shqipëri po rritet me shpejtësi...
+Category: Teknologji
+Image: https://picsum.photos/seed/tekno1/800/450
+Status: published
+Pinned: 1
+Tags: IA, startup
+---
+Title: Rruga e re Tiranë–Durrës përfundon fazën e parë
+Summary: Projekti pritet të lehtësojë trafikun drejt bregdetit.
+Content: Autoritetet njoftuan se faza e parë përfundoi dhe do të hapen korsitë shtesë...
+Category: Shqipëri
+Image: https://picsum.photos/seed/rruga1/800/450
+Status: published
+Pinned: 1
+Tags: infrastrukturë, trafik
+---
+Title: Rriten udhëtimet drejt Ballkanit
+Summary: Operatorët raportojnë kërkesë të lartë për fundjavë.
+Content: Agjencitë turistike theksojnë trendin e fundit të udhëtimeve të shpejta...
+Category: Lifestyle
+Image: https://picsum.photos/seed/turizem1/800/450
+Status: published
+Pinned: 1
+Tags: turizëm, fundjavë
+---
+Title: Kampionati: Derby i kryeqytetit mbyllet pa gola
+Summary: Ndeshje me ritëm, pak raste të pastra.
+Content: Stadiumi ishte i mbushur plot, por rrjetat nuk u tundën...
+Category: Opinion
+Image: https://picsum.photos/seed/sport1/800/450
+Status: published
+Pinned: 0
+Tags: sport
+---
+Title: Çmimet e karburanteve bien lehtë
+Summary: Zbritje mesatare prej 3 lekë/litër.
+Content: Komisioni njoftoi kufijtë e rinj të çmimeve për javën në vijim...
+Category: Shqipëri
+Image: https://picsum.photos/seed/nafte1/800/450
+Status: published
+Pinned: 0
+Tags: ekonomi
+---
+Title: Telefonët ‘foldable’ në vitin 2025
+Summary: Prodhuesit premtojnë ekrane më të qëndrueshme.
+Content: Gjenerata e re e pajisjeve të palosshme sjell bateri më të mira dhe kamera të përmirësuara...
+Category: Teknologji
+Image: https://picsum.photos/seed/fold1/800/450
+Status: published
+Pinned: 0
+Tags: mobile
+---
+Title: Samiti: fokus te energjia e gjelbër
+Summary: Vendet marrin angazhime për projekte fotovoltaike.
+Content: Diskutimet u përqendruan te diversifikimi i burimeve dhe eficienca...
+Category: Botë
+Image: https://picsum.photos/seed/green1/800/450
+Status: published
+Pinned: 0
+Tags: mjedis
+---
+Title: Tregu i punës për programuesit
+Summary: Rritje kërkese për profile ‘full‑stack’.
+Content: Kompani vendase dhe të huaja po kërkojnë talente me eksperiencë në cloud dhe AI...
+Category: Teknologji
+Image: https://picsum.photos/seed/dev1/800/450
+Status: published
+Pinned: 0
+Tags: karrierë
